@@ -30,3 +30,4 @@ git history.
 * `files` lists what is published (the main file, README, CHANGES and
   LICENSE; `test/` and `.github/` are no longer in the package), and
   `publishConfig.access` is `public`.
+* The repository has an `.nvmrc` that selects Node.js 24.
